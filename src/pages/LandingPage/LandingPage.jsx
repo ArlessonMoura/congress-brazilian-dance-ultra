@@ -73,6 +73,7 @@ class LandingPage extends Component {
                 <Fade delay="150">
                   <div className="date">
                     <p>
+                      TESTE ALUNOS MENTORIA
                       <Translator path="home.text1" />
                     </p>
                     <p>
